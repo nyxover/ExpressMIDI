@@ -86,3 +86,7 @@ g++ -std=c++17 tests/engine_test.cpp -o engine_test && ./engine_test
 - Le rendu par note en MPE dépend de l'hôte, du routage et de l'instrument récepteur.
 - Interface générique JUCE, volontairement minimale.
 - Le plugin n'a pas encore été validé dans un grand nombre de DAW.
+
+## Soutien
+
+☕ Soutenir le projet : https://ko-fi.com/nyxover
